@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products | SmartMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SmartMart</h1>
+          <p>Supermarket Control</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/products.html">Products</a>
+        <a href="/inventory.html">Inventory</a>
+        <a href="/sales.html">Sales & Orders</a>
+        <a href="/suppliers.html">Suppliers</a>
+        <a href="/reports.html">Reports</a>
+      </nav>
+    </aside>
+    <main class="main">
+      
+<div class="topbar">
+  <div>
+    <h2>Products</h2>
+    <p>Add, edit, delete and search supermarket items.</p>
+  </div>
+  <input id="searchInput" class="search" placeholder="Search products...">
+</div>
+<div class="panel">
+  <h3>Add / Edit Product</h3>
+  <form id="productForm" class="form-grid">
+    <input id="name" placeholder="Product name" required>
+    <input id="category" placeholder="Category" required>
+    <input id="barcode" placeholder="Barcode" required>
+    <input id="price" type="number" placeholder="Price" required>
+    <input id="quantity" type="number" placeholder="Quantity" required>
+    <input id="supplier" placeholder="Supplier" required>
+    <input id="expiryDate" type="date" required>
+    <select id="status"><option>Available</option><option>Low Stock</option><option>Expired</option><option>Out of Stock</option></select>
+    <button type="submit">Save Product</button>
+  </form>
+</div>
+<div class="panel">
+  <h3>Product List</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Name</th><th>Category</th><th>Barcode</th><th>Price</th><th>Qty</th><th>Supplier</th><th>Status</th><th>Action</th></tr></thead>
+      <tbody id="productsTable"></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/products.js"></script>
+</body>
+</html>

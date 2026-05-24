@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sales & Orders | SmartMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SmartMart</h1>
+          <p>Supermarket Control</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/products.html">Products</a>
+        <a href="/inventory.html">Inventory</a>
+        <a href="/sales.html">Sales & Orders</a>
+        <a href="/suppliers.html">Suppliers</a>
+        <a href="/reports.html">Reports</a>
+      </nav>
+    </aside>
+    <main class="main">
+      
+<div class="topbar">
+  <div><h2>Sales & Orders</h2><p>Record sales and automatically deduct stock.</p></div>
+</div>
+<div class="panel">
+  <h3>Record Sale</h3>
+  <form id="salesForm" class="form-grid">
+    <select id="productId"></select>
+    <input id="saleQuantity" type="number" placeholder="Quantity" required>
+    <select id="payment"><option>Cash</option><option>Mpesa</option><option>Card</option></select>
+    <button type="submit">Record Sale</button>
+  </form>
+</div>
+<div class="panel">
+  <h3>Sales History</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Product</th><th>Qty</th><th>Total</th><th>Payment</th><th>Date</th></tr></thead>
+      <tbody id="salesTable"></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/sales.js"></script>
+</body>
+</html>

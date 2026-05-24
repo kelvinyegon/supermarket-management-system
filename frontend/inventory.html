@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory | SmartMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SmartMart</h1>
+          <p>Supermarket Control</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/products.html">Products</a>
+        <a href="/inventory.html">Inventory</a>
+        <a href="/sales.html">Sales & Orders</a>
+        <a href="/suppliers.html">Suppliers</a>
+        <a href="/reports.html">Reports</a>
+      </nav>
+    </aside>
+    <main class="main">
+      
+<div class="topbar">
+  <div><h2>Inventory</h2><p>Monitor stock levels, expiry dates and restock alerts.</p></div>
+</div>
+<div class="panel">
+  <h3>Inventory Status</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Product</th><th>Category</th><th>Quantity</th><th>Expiry Date</th><th>Stock Level</th></tr></thead>
+      <tbody id="inventoryTable"></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/inventory.js"></script>
+</body>
+</html>

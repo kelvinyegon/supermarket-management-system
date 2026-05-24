@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard | SmartMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SmartMart</h1>
+          <p>Supermarket Control</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/products.html">Products</a>
+        <a href="/inventory.html">Inventory</a>
+        <a href="/sales.html">Sales & Orders</a>
+        <a href="/suppliers.html">Suppliers</a>
+        <a href="/reports.html">Reports</a>
+      </nav>
+    </aside>
+    <main class="main">
+      
+<div class="topbar">
+  <div>
+    <h2>Dashboard</h2>
+    <p>Supermarket performance overview.</p>
+  </div>
+  <input class="search" placeholder="Search supermarket data...">
+</div>
+<div class="grid">
+  <div class="card"><span>Total Products</span><h3 id="totalProducts">0</h3></div>
+  <div class="card"><span>Total Revenue</span><h3 id="totalRevenue">0</h3></div>
+  <div class="card"><span>Total Stock</span><h3 id="totalStock">0</h3></div>
+  <div class="card"><span>Low Stock</span><h3 id="lowStockCount">0</h3></div>
+</div>
+<div class="panel">
+  <h3>Category Chart</h3>
+  <div id="categoryChart" class="chart-bars"></div>
+</div>
+<div class="panel">
+  <h3>Recent Sales</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Product</th><th>Qty</th><th>Total</th><th>Payment</th><th>Date</th></tr></thead>
+      <tbody id="recentSales"></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

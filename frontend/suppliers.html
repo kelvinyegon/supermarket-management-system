@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Suppliers | SmartMart</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="logo">S</div>
+        <div>
+          <h1>SmartMart</h1>
+          <p>Supermarket Control</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="/dashboard.html">Dashboard</a>
+        <a href="/products.html">Products</a>
+        <a href="/inventory.html">Inventory</a>
+        <a href="/sales.html">Sales & Orders</a>
+        <a href="/suppliers.html">Suppliers</a>
+        <a href="/reports.html">Reports</a>
+      </nav>
+    </aside>
+    <main class="main">
+      
+<div class="topbar">
+  <div><h2>Suppliers</h2><p>Manage supermarket suppliers and delivery records.</p></div>
+</div>
+<div class="panel">
+  <h3>Add Supplier</h3>
+  <form id="supplierForm" class="form-grid">
+    <input id="supplierName" placeholder="Supplier name" required>
+    <input id="supplierContact" placeholder="Contact" required>
+    <input id="supplierEmail" placeholder="Email" required>
+    <input id="supplierItems" placeholder="Items supplied" required>
+    <select id="supplierStatus"><option>Active</option><option>Pending Delivery</option><option>Inactive</option></select>
+    <button type="submit">Save Supplier</button>
+  </form>
+</div>
+<div class="panel">
+  <h3>Supplier List</h3>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>Name</th><th>Contact</th><th>Email</th><th>Items</th><th>Status</th></tr></thead>
+      <tbody id="suppliersTable"></tbody>
+    </table>
+  </div>
+</div>
+    </main>
+  </div>
+  <script src="/js/api.js"></script>
+  <script src="/js/suppliers.js"></script>
+</body>
+</html>

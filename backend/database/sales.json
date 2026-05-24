@@ -1,0 +1,5 @@
+[
+  {"id":1,"productId":1,"productName":"Coca Cola 500ml","quantity":3,"total":360,"payment":"Cash","date":"2026-05-16"},
+  {"id":2,"productId":4,"productName":"Rice 2kg","quantity":2,"total":860,"payment":"Mpesa","date":"2026-05-16"},
+  {"id":3,"productId":2,"productName":"Brookside Milk 1L","quantity":4,"total":720,"payment":"Card","date":"2026-05-15"}
+]

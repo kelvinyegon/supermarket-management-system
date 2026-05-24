@@ -1,0 +1,18 @@
+{
+  "name": "supermarket-management-system",
+  "version": "1.0.0",
+  "description": "SoundCloud-inspired supermarket item management system with 6+ pages, Node.js/Express backend and JSON storage.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}

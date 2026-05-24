@@ -1,0 +1,5 @@
+[
+  {"id":1,"name":"Coca Cola Distributors","contact":"0700000001","email":"sales@coca.example","items":"Soft drinks","status":"Active"},
+  {"id":2,"name":"Brookside Dairy","contact":"0700000002","email":"dairy@example.com","items":"Milk and yoghurt","status":"Active"},
+  {"id":3,"name":"Fresh Farm","contact":"0700000003","email":"farm@example.com","items":"Fruits and vegetables","status":"Pending Delivery"}
+]
